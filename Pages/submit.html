@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Story</title>
+  <link rel="stylesheet" href="../Assets/style.css">
+</head>
+<body>
+  <main>
+    <h2>✍️ Submit Your Story</h2>
+    <form id="storyForm">
+      <input type="text" id="title" placeholder="Title" required>
+      <input type="text" id="category" placeholder="Category" required>
+      <textarea id="description" placeholder="Short Description" required></textarea>
+      <textarea id="content" placeholder="Full Story" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="submitMessage"></p>
+  </main>
+
+  <script src="assets/js/firebase-config.js"></script>
+  <script src="../Assets/submit.js"></script>
+</body>
+</html>
